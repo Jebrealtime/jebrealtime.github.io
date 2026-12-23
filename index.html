@@ -154,6 +154,10 @@ h2{font:800 clamp(30px,7vw,40px)/1.02 var(--display);letter-spacing:-.025em;marg
 .grp .proj:hover{color:var(--accent)}
 .grp .where{margin:2px 0 10px;color:var(--muted);font-size:14px}
 .grp ul{list-style:none;margin:0;padding:0}
+.sub{font:800 22px/1.1 var(--display);letter-spacing:-.015em;margin:30px 0 12px}
+h2 + .sub{margin-top:0}
+.shot{overflow:hidden}
+.shot img{display:block;width:calc(100% + 36px);max-width:none;height:auto;aspect-ratio:16/9;object-fit:cover;margin:-18px -18px 16px;border-bottom:1px solid var(--line)}
 .areas{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 18px;padding:0;list-style:none}
 .areas li{background:var(--surface);border:1px solid var(--line);border-radius:99px;padding:6px 14px;font-weight:600;font-size:14px}
 .faq{background:var(--surface);border:1px solid var(--line);border-radius:16px;overflow:hidden}
@@ -233,6 +237,56 @@ button:focus-visible,a:focus-visible{outline:2px solid var(--accent);outline-off
   <section>
     <div class="label">Proof</div>
     <h2>Work I've done</h2>
+    <h3 class="sub">Sites for clients</h3>
+    <div class="work">
+      <div class="grp shot"><a href="https://www.mattpalmierimusic.com/" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><img src="work/matt-palmieri.jpg" alt="" width="960" height="540" loading="lazy"></a><h3>Musician site</h3><a class="proj" href="https://www.mattpalmierimusic.com/" target="_blank" rel="noopener">Matt Palmieri Music &#8599;</a><p class="where">Country singer-songwriter, Shenandoah Valley</p><ul>
+        <li><svg viewBox="0 0 24 24"><path d="m5 12 5 5 9-10"/></svg>Custom-coded site running on Wix</li>
+        <li><svg viewBox="0 0 24 24"><path d="m5 12 5 5 9-10"/></svg>Show list the family updates themselves</li>
+        <li><svg viewBox="0 0 24 24"><path d="m5 12 5 5 9-10"/></svg>Booking form, music and tip jar</li>
+      </ul></div>
+      <div class="grp shot"><a href="https://www.divorcenters.net/" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><img src="work/divorcenters.jpg" alt="" width="960" height="540" loading="lazy"></a><h3>Redesign + SEO</h3><a class="proj" href="https://www.divorcenters.net/" target="_blank" rel="noopener">Divorcenters, Inc. &#8599;</a><p class="where">Uncontested divorce paperwork, Florida</p><ul>
+        <li><svg viewBox="0 0 24 24"><path d="m5 12 5 5 9-10"/></svg>Homepage redesign that kept the look he liked</li>
+        <li><svg viewBox="0 0 24 24"><path d="m5 12 5 5 9-10"/></svg>Google cleanup: page titles, links, descriptions</li>
+        <li><svg viewBox="0 0 24 24"><path d="m5 12 5 5 9-10"/></svg>Got the old .com pointing to the new site</li>
+      </ul></div>
+      <div class="grp shot"><a href="https://www.plainspokenstudios.com/" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><img src="work/plainspoken.jpg" alt="" width="960" height="540" loading="lazy"></a><h3>Redesign + custom tools</h3><a class="proj" href="https://www.plainspokenstudios.com/" target="_blank" rel="noopener">Plainspoken Studios &#8599;</a><p class="where">Writing and editing studio, Arizona</p><ul>
+        <li><svg viewBox="0 0 24 24"><path d="m5 12 5 5 9-10"/></svg>Full site redesign</li>
+        <li><svg viewBox="0 0 24 24"><path d="m5 12 5 5 9-10"/></svg>Digital postcard maker built from scratch</li>
+        <li><svg viewBox="0 0 24 24"><path d="m5 12 5 5 9-10"/></svg>Member logins and checkout</li>
+      </ul></div>
+    </div>
+    <h3 class="sub">My own products</h3>
+    <div class="work">
+      <div class="grp shot"><a href="https://crewproofapp.com/" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><img src="work/crewproof.jpg" alt="" width="960" height="540" loading="lazy"></a><h3>App I built and run</h3><a class="proj" href="https://crewproofapp.com/" target="_blank" rel="noopener">Crewproof &#8599;</a><p class="where">Shift management for any business with a crew</p><ul>
+        <li><svg viewBox="0 0 24 24"><path d="m5 12 5 5 9-10"/></svg>Checklists, schedule, time clock and work orders</li>
+        <li><svg viewBox="0 0 24 24"><path d="m5 12 5 5 9-10"/></svg>Pulls tips in from Clover and Square</li>
+        <li><svg viewBox="0 0 24 24"><path d="m5 12 5 5 9-10"/></svg>Nightly report emailed to the owner</li>
+        <li><svg viewBox="0 0 24 24"><path d="m5 12 5 5 9-10"/></svg>Live demo, no sign-up</li>
+      </ul></div>
+      <div class="grp shot"><a href="https://otherink.com/" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><img src="work/otherink.jpg" alt="" width="960" height="540" loading="lazy"></a><h3>Service I built and run</h3><a class="proj" href="https://otherink.com/" target="_blank" rel="noopener">Otherink &#8599;</a><p class="where">Finds AI bots abusing forums and wikis</p><ul>
+        <li><svg viewBox="0 0 24 24"><path d="m5 12 5 5 9-10"/></svg>Website and the scanning engine behind it</li>
+        <li><svg viewBox="0 0 24 24"><path d="m5 12 5 5 9-10"/></svg>Free check for site owners</li>
+        <li><svg viewBox="0 0 24 24"><path d="m5 12 5 5 9-10"/></svg>Public findings and guides</li>
+      </ul></div>
+    </div>
+    <h3 class="sub">Demos you can play with</h3>
+    <div class="work">
+      <div class="grp shot"><a href="https://headless-pvuxopdntzx-jeb3194-1407.wix-site-host.com/" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><img src="work/pawleypocket.jpg" alt="" width="960" height="540" loading="lazy"></a><h3>Game, still in testing</h3><a class="proj" href="https://headless-pvuxopdntzx-jeb3194-1407.wix-site-host.com/" target="_blank" rel="noopener">PawleyPocket &#8599;</a><p class="where">90s-style virtual pet you can play now</p><ul>
+        <li><svg viewBox="0 0 24 24"><path d="m5 12 5 5 9-10"/></svg>Hatch and raise a puppy, kitten or bunny</li>
+        <li><svg viewBox="0 0 24 24"><path d="m5 12 5 5 9-10"/></svg>Teach it tricks with finger gestures</li>
+        <li><svg viewBox="0 0 24 24"><path d="m5 12 5 5 9-10"/></svg>Follows your real local weather</li>
+      </ul></div>
+      <div class="grp shot"><a href="https://headless-fuzhbwsjyxn-jeb3194-1407.wix-site-host.com/" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><img src="work/lawn-quote.jpg" alt="" width="960" height="540" loading="lazy"></a><h3>Demo</h3><a class="proj" href="https://headless-fuzhbwsjyxn-jeb3194-1407.wix-site-host.com/" target="_blank" rel="noopener">Instant Lawn Quote &#8599;</a><p class="where">Made-up lawn company, real working tool</p><ul>
+        <li><svg viewBox="0 0 24 24"><path d="m5 12 5 5 9-10"/></svg>Trace your yard on a satellite map</li>
+        <li><svg viewBox="0 0 24 24"><path d="m5 12 5 5 9-10"/></svg>Price shows up on the spot</li>
+        <li><svg viewBox="0 0 24 24"><path d="m5 12 5 5 9-10"/></svg>Owner sets their own rates</li>
+      </ul></div>
+      <div class="grp shot"><a href="https://headless-gnsayqmcntp-jeb3194-1407.wix-site-host.com/" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><img src="work/trailhead-log.jpg" alt="" width="960" height="540" loading="lazy"></a><h3>Demo</h3><a class="proj" href="https://headless-gnsayqmcntp-jeb3194-1407.wix-site-host.com/" target="_blank" rel="noopener">Trailhead Log &#8599;</a><p class="where">Live activity counter on a Wix database</p><ul>
+        <li><svg viewBox="0 0 24 24"><path d="m5 12 5 5 9-10"/></svg>Every tap gets saved to the database</li>
+        <li><svg viewBox="0 0 24 24"><path d="m5 12 5 5 9-10"/></svg>Totals update on their own</li>
+      </ul></div>
+    </div>
+    <h3 class="sub">Store + backend</h3>
     <div class="work">
       <!-- Hidden until Blades+Bevels says OK to show it. SEO work only, not the site build.
       <div class="grp"><h3>SEO</h3><a class="proj" href="https://www.bladesandbevels.com/" target="_blank" rel="noopener">Blades+Bevels &#8599;</a><p class="where">Cosmetic tattoo studio, Harrisonburg</p><ul>
